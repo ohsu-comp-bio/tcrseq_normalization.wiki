@@ -48,3 +48,16 @@ Tumor (both fresh and ffpe) and peripheral blood samples are collected from mice
 
 10. Compute repertoire metrics, such as Shannon Entropy, clonality, max clone count, etc.
 
+## Identified Sources of Variation
+
+1. ei - amplification bias; expect a given sample to have variable final spike counts, even though initial counts are equal
+     + What influence does each primer (or primer pair) have on amplification of spikes in PCR1?
+     + What are the expected counts for a spike, given its primer pair?
+
+2. gi - DNA concentration bias; expect a spike to have similar counts across all samples
+     + What influence do varying concentrations of T-Cell DNA have on spike amplification?
+     + Does absolute T-Cell concentration matter, or only the concentration of clonotypes that amplify a particular primer pair?
+
+3. ni - noise
+     + What noise is introduced by sample variation?
+
