@@ -61,3 +61,6 @@ Tumor (both fresh and ffpe) and peripheral blood samples are collected from mice
 3. ni - noise
      + What noise is introduced by sample variation?
 
+## Potential models for expected spike and clonotype counts
++ spike: f(k, ei, gi, ni) = spike count     (where k is spike concentration)
++ clonotype: f(ci, ei, ni) = clonotype count    (where ci is initial clonotype count)
