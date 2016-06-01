@@ -18,6 +18,8 @@ General:  Reviewed and discussed alignment pretty prints.  JB noted that Black S
 
 [Issue #8](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/8):  Target comparison of findings at end-of-June / beginning-of-July.  Continue with BD and TS taking lead on chi-squared approach, WH and JB on regression approach.  
 
+Genera:  Continually update GitHub with results.  "If it doesn't exist here, it doesn't exist."
+
 
 
 
