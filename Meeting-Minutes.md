@@ -4,4 +4,4 @@
 
 No issue:  WH to spend ~1-2 hours cataloguing possible MiXCR alternatives.  Noted that any new piece of software will need to be validated, just as MiXCR is getting validated now.
 
-[Issue #11](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/11):  
+[Issue #11](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/11):  WH reran analysis of MiXCR results on final equivolume sample.  Results consistent with previous results, with the additional observation that 160107 equivolume was arguably the worst of the lot.  
