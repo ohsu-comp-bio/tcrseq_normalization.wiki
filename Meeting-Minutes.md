@@ -1,3 +1,26 @@
+## 8 June 2016
+
+[Issue #15](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/15):  Checked status, version 1.7.4 not yet released.
+
+[Issue #11](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/11):  Discussed alternatives to MiXCR.  Results [here](https://ohsu.app.box.com/files/0/f/7119434441/1/f_69120313897).
+
+General:  New batch of samples being processed by Core.  Expect data available week of 13 June.  Very interested in how new results stack up against previous results (across all metrics).
+
+[Issue #11](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/11):  Reviewed some of the alignment pretty-prints.  Discussed possibility of off-target amplification, after inspecting alignments - based on our sample seems quite possible.  Identified two possible QC metrics for identifying off-target amplification:
+
+1. Flag all reads for possible off-target amplification where the length, in bases, from the beginning of the V-region to the end of the J-region, falls below 170 or is above 240.
+2. Unflag all reads flagged by (1) where V-region alignment is 30 or more bases long
+
+(These would need refinement, of course!)
+
+As additional QC metric, discussed use of bucketed histogram for understanding alignment lengths for V-regions and J-regions.  
+
+[Issue #8](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/8):  Teams on-track to perform comparison of findings at end-of-June / beginning-of-July.  Continue with BD and TS taking lead on chi-squared approach, WH and JB on regression approach.  
+
+General:  Continually update GitHub with results.  "If it doesn't exist here, it doesn't exist."
+
+
+
 ## 1 June 2016
 
 [Issue #15](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/15):  per MiXCR development team, bug should be fixed and released in MiXCR 1.7.4, likely week of 6 June.
@@ -18,7 +41,7 @@ General:  Reviewed and discussed alignment pretty prints.  JB noted that Black S
 
 [Issue #8](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/8):  Target comparison of findings at end-of-June / beginning-of-July.  Continue with BD and TS taking lead on chi-squared approach, WH and JB on regression approach.  
 
-Genera:  Continually update GitHub with results.  "If it doesn't exist here, it doesn't exist."
+General:  Continually update GitHub with results.  "If it doesn't exist here, it doesn't exist."
 
 
 
