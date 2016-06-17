@@ -1,3 +1,13 @@
+## 15 June 2016
+
+[Issue #15](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/15):  Checked status, version 1.7.4 not yet released.
+
+[Issue #11](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/11):  WH has plans to meet with John Letaw, regarding using BWA-MEM.  We'll compare the alignments generated from BWA-MEM with those produced by MiXCR.  Results used for cross-validation of MiXCR.
+
+General:  New batch of samples being processed by Core.  Expect data available any day now.
+
+[Issue #11](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/11):  Explored effects of proposed QC checks below.  See WH's report [here](https://github.com/ohsu-computational-biology/tcrseq_normalization/blob/wes/reports/alignment_length.pdf).
+
 ## 8 June 2016
 
 [Issue #15](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/15):  Checked status, version 1.7.4 not yet released.
