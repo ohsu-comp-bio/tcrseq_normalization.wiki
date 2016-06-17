@@ -6,7 +6,13 @@
 
 General:  New batch of samples being processed by Core.  Expect data available any day now.
 
-[Issue #11](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/11):  Explored effects of proposed QC checks below.  See WH's report [here](https://github.com/ohsu-computational-biology/tcrseq_normalization/blob/wes/reports/alignment_length.pdf).
+[Issue #11](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/11):  Explored effects of proposed QC checks below.  See WH's report [here](https://github.com/ohsu-computational-biology/tcrseq_normalization/blob/wes/reports/alignment_length.pdf).  Some remarks:
+- There's a tension between this fact in the report:  "At this point, we have flagged 20.6% of our reads as “bad”, and 79.4% of our reads as good. In comparison, looking at only our alignments that successfully assemble to clones, we’ve flagged 0% of our reads as bad and 100% of our reads as good (Although there is actually 1 read that is still considered bad, but I rounded the percents to 2 decimal places)."  (page 3), and the plot shown in "Equiv_151124 Distribution of V and J Alignment Lengths"
+- Are the QC metrics proposed below adequate or correct?
+
+DM to make table showing expected lengths (or min/maxes) of regions.  This table could be used to create some QC tests.
+
+[Issue #8](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/8):  Teams on-track to perform comparison of findings at end-of-June / beginning-of-July.  Continue with BD and TS taking lead on chi-squared approach, WH and JB on regression approach.  
 
 ## 8 June 2016
 
