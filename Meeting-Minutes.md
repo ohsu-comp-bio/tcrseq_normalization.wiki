@@ -6,7 +6,13 @@ WH meeting with John Letaw regarding Galaxy on ExaCloud.
 
 [Issue #11](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/11):  DM uploaded the [specimen identification file}(https://ohsu.app.box.com/files/0/f/8485211449/1/f_71108197885).  DM to add column with explanation about sample composition.
 
+[Issue #11](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/11):  WH analysis (NEED LINK) identifying a particular primer pair (V13-3 and J2-4) appearing in all samples (including the "pure water" samples).
+
+[Issue #11](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/11):  Spikes are appearing in all samples, even in the "pure water" samples.  WH to test functioning of spike identification tool, time permitting.
+
 [Issue #8](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/8):  Teams will discuss results at next meeting (29 June).    
+
+General:  WH to complete runs of new samples for DM (per LC's request).
 
 ## 15 June 2016
 
