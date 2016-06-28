@@ -1,3 +1,11 @@
+## 22 June 2016
+
+[Issue #15](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/15):  WH upgraded us to version 1.7.4.  Probably appears to be persisting.  WH filling out bug report.  For now, workaround is to rerun the tool.
+
+WH meeting with John Letaw regarding Galaxy on ExaCloud.
+
+[Issue #11](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/11):  DM uploaded specimen identification file. 
+
 ## 15 June 2016
 
 [Issue #15](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/15):  Checked status, version 1.7.4 not yet released.
