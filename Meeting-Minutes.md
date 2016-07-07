@@ -15,8 +15,7 @@ General:
 
 [Issue #8](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/8):  BD, JB, and WH to follow up offline regarding primer independence.  Discuss both stepwise regression as a method, as well as particular implementation details.
 
-
-
+DM beginning primer iteration process.  Samples should be submitted to Core within next few days.
 
 ## 22 June 2016
 
