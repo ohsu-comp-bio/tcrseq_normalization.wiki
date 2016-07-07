@@ -1,3 +1,23 @@
+## 6 July 2016
+
+General:
+- PL out next two sessions
+--- DM will scribe
+--- JB will lead meetings
+
+- Sample description file
+--- DM will reformat columns to clarify
+--- WH will upload into Box or GitHub.  Please overwrite [this file](https://ohsu.app.box.com/files/0/f/8485211449/1/f_71108197885)
+
+[Issue #11](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/11):  Presence of particular primer combination in all samples suggests contamination; see [report](https://github.com/ohsu-computational-biology/tcrseq_normalization/blob/wes/reports/V13-3_J2-4_Investigation.pdf).  DM will modify her sample preparation technique.
+
+[Issue #11](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/11):  WH recommends escalating priority of external validation of MiXCR's functionality.  WH to assemble approach plan & document:  what tests are we performing, what metrics will be used to assess results, etc.  WH will present to group, get OK, then execute.
+
+[Issue #8](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/8):  BD, JB, and WH to follow up offline regarding primer independence.  Discuss both stepwise regression as a method, as well as particular implementation details.
+
+
+
+
 ## 22 June 2016
 
 [Issue #15](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/15):  WH upgraded us to version 1.7.4.  Probably appears to be persisting.  WH filling out bug report.  For now, workaround is to rerun the tool.
