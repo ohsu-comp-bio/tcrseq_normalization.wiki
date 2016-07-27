@@ -1,38 +1,60 @@
+## 20 July, 2016
+[Issue #7](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/7): Amplification Bias
+- Over-represented spikes were 13-1, 13-2, and 13-3
+  + Check sequence similarity
+  + Reduce concentration in future runs
+- Need to check under-represented as well
+- Repeat analysis for J's
+- Compare with chi-squared values and regression values
+
+[Issue #7](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/7): 2 CT Range in spike counts
+- Total Read count trend was the same
+- Compare to DNA concentration after PCR
+- Is trend the same in other samples that aren't solely spikes?
+
+[Issue # 7](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/7): Reads in spike-only samples
+- Not likely to be from p14
+- How many remain when both spikes are removed
+- Establish baseline of spike barcodes in non-spike sequences
+
+
+
+
 ## 13 July 2016
 
 [Issue #11](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/11): BWA-MEM Alignment
 
-     1. Use to check the quality of MiXCR alignments (mainly to check if we get hits from other region of the mouse genome   
+- Use to check the quality of MiXCR alignments (mainly to check if we get hits from other region of the mouse genome   
 
-     2. Do reads align to random genes in mouse genome, to nothing in the mouse genome (primer-dimers or fish?!), or to VDJ genes)
+- Do reads align to random genes in mouse genome, to nothing in the mouse genome (primer-dimers or fish?!), or to VDJ genes)?
 
-          a) WH: Align reads from DNA160609LC batch
+ + WH: Align reads from DNA160609LC batch
 
-          b) Utilize Kraken (metagenomics tool) if we have large amounts of reads that don’t align to mouse at all
+ + Utilize Kraken (metagenomics tool) if we have large amounts of reads that don’t align to mouse at all
 
-     3. WH to meet with JL and JB on Monday 7/18 to discuss implementation
+- WH to meet with JL and JB on Monday 7/18 to discuss implementation
 
 
-[Issue #16](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/16): Spike counts – are these being mis-counted?
+[Issue #7](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/7): Spike counts – are these being mis-counted?
 
-1.	We use the spike barcode to count them, but if V/J primers are mis-priming the spikes, we could have incorrect counts. Example: V1 primes the spike for V5 very well. The counts for all V1 spikes will be lowered and the counts for all V5 spikes will be increased.
+- We use the spike barcode to count them, but if V/J primers are mis-priming the spikes, we could have incorrect counts. Example: V1 primes the spike for V5 very well. The counts for all V1 spikes will be lowered and the counts for all V5 spikes will be increased.
 
-2. Discussion of possible areas of problems and/or troubleshooting
+- Discussion of possible areas of problems and/or troubleshooting
 
-     a)	Perform PCR in sub-pools? Are there certain V’s that don’t play nicely with one another and that can’t be in the same reaction together? Split into two groups of V’s with all the J’s and run 2 PCRs and combine the product for the 2nd stage PCR.
+  + Perform PCR in sub-pools? Are there certain V’s that don’t play nicely with one another and that can’t be in the same reaction together? Split into two groups of V’s with all the J’s and run 2 PCRs and combine the product for the 2nd stage PCR.
 
-     b)	Utilize molecular inversion probes instead of multiplex primers. (like Brian O’Roak)
+  + Utilize molecular inversion probes instead of multiplex primers. (like Brian O’Roak)
 		Possibility of funding – Julja has info
 
-[Issue # 17](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/17): 2 CT range of spike counts between samples (for spike-only samples).  
-     1.	Effect of old PCR machine?  
-     2.	Ask Bob to check cluster density values.  
-     3.	Send Tomi data to check Bob’s equivolume Vs equimolar data.  
-     4.	WH to determine total read counts from these samples, to see if trend is the same  
+[Issue # 7](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/7): 2 CT range of spike counts between samples (for spike-only samples).  
+- Effect of old PCR machine?  
+- Ask Bob to check cluster density values.  
+- Send Tomi data to check Bob’s equivolume Vs equimolar data.  
+- WH to determine total read counts from these samples, to see if trend is the same  
 		
-[Issue # 18](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/18): We have reads in spike-only samples after we run the remove.spikes program  
-     1.	Are they from the p14 contamination? WH  
-     2.	What proportion of total reads are they? (1% of total reads = 10% of the error rate?) WH  
+[Issue # 7](https://github.com/ohsu-computational-biology/tcrseq_normalization/issues/7): We have reads in spike-only samples after we run the remove.spikes program  
+- Are they from the p14 contamination? WH  
+- What proportion of total reads are they? (1% of total reads = 10% of the error rate?) WH  
 
 
 ## 6 July 2016
